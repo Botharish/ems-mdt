@@ -1,0 +1,78 @@
+-- Promotion exam questions. Loaded on the server only, so players cannot read the answers.
+-- answer = number of the correct option (1 to 4). Questions and options are shuffled for every attempt.
+
+ExamQuestions = {
+    -- Resuscitation
+    { text = 'How fast should chest compressions be for an adult?', answer = 1,
+      options = { '100 to 120 per minute', '60 to 80 per minute', '140 to 160 per minute', '40 to 60 per minute' } },
+    { text = 'What is the compression to breath ratio for CPR on an adult?', answer = 2,
+      options = { '15 to 1', '30 to 2', '10 to 5', '50 to 2' } },
+    { text = 'How deep should chest compressions be on an adult?', answer = 3,
+      options = { '1 to 2 cm', '2 to 3 cm', '5 to 6 cm', '9 to 10 cm' } },
+    { text = 'Where do the two AED pads go on an adult?', answer = 4,
+      options = { 'Both on the stomach', 'One on each shoulder', 'Both on the back', 'Upper right chest and lower left side' } },
+    { text = 'What must you do right before an AED gives a shock?', answer = 1,
+      options = { 'Make sure nobody is touching the patient', 'Hold the patient still', 'Pour water on the pads', 'Start a new round of breaths' } },
+    { text = 'A patient is unconscious but breathing normally, with no sign of injury. What position do you use?', answer = 2,
+      options = { 'Sitting up', 'Recovery position', 'Flat on the stomach', 'Standing with support' } },
+
+    -- Assessment
+    { text = 'What do you check first when you arrive on a scene?', answer = 3,
+      options = { 'The patient\'s ID', 'The patient\'s pulse', 'That the scene is safe', 'Who called it in' } },
+    { text = 'What does ABC stand for in a patient assessment?', answer = 4,
+      options = { 'Arms, back, chest', 'Alert, bandage, carry', 'Ambulance, bed, clinic', 'Airway, breathing, circulation' } },
+    { text = 'What is a normal resting heart rate for an adult?', answer = 1,
+      options = { '60 to 100 beats per minute', '20 to 40 beats per minute', '120 to 150 beats per minute', '150 to 180 beats per minute' } },
+    { text = 'What is a normal breathing rate for a resting adult?', answer = 2,
+      options = { '4 to 8 breaths per minute', '12 to 20 breaths per minute', '30 to 40 breaths per minute', '45 to 60 breaths per minute' } },
+    { text = 'What is the highest score on the Glasgow Coma Scale?', answer = 3,
+      options = { '3', '10', '15', '20' } },
+    { text = 'What is a normal capillary refill time?', answer = 4,
+      options = { '10 seconds', 'About 6 seconds', 'About 4 seconds', '2 seconds or less' } },
+    { text = 'Which signs point to shock?', answer = 1,
+      options = { 'Pale, cold, sweaty skin with a fast, weak pulse', 'Warm, dry skin with a slow, strong pulse', 'Red skin and a strong appetite', 'Slow, deep breathing and a normal pulse' } },
+    { text = 'One side of a patient\'s face is drooping and their speech is slurred. What do you suspect?', answer = 2,
+      options = { 'A broken jaw', 'A stroke', 'A common cold', 'Dehydration' } },
+
+    -- Trauma
+    { text = 'What is the first step for heavy bleeding from an arm?', answer = 3,
+      options = { 'Give the patient water', 'Take an X-ray', 'Apply firm, direct pressure', 'Wash the wound for ten minutes' } },
+    { text = 'Where do you place a tourniquet on a bleeding limb?', answer = 4,
+      options = { 'Directly on a joint', 'Below the wound', 'On the wound itself', 'Above the wound, between it and the heart' } },
+    { text = 'A patient has a knife stuck in the abdomen. What do you do with it?', answer = 1,
+      options = { 'Leave it in and stabilise it', 'Pull it out quickly', 'Push it in further', 'Ask the patient to remove it' } },
+    { text = 'A crash victim has severe neck pain. What comes first?', answer = 2,
+      options = { 'Help them walk to the ambulance', 'Keep the head and neck still', 'Turn the head to check movement', 'Sit them upright' } },
+    { text = 'How do you treat a fresh burn?', answer = 3,
+      options = { 'Rub ice on it', 'Cover it with butter', 'Cool it under running water', 'Pop any blisters' } },
+    { text = 'What do you do for a suspected broken leg before moving the patient?', answer = 4,
+      options = { 'Pull it straight by force', 'Massage it', 'Ask them to stand on it', 'Splint it to keep it still' } },
+
+    -- Medical emergencies
+    { text = 'What medicine is given first for a severe allergic reaction?', answer = 1,
+      options = { 'Adrenaline (epinephrine)', 'Antibiotics', 'Insulin', 'Cough syrup' } },
+    { text = 'What do you do while a patient is having a seizure?', answer = 2,
+      options = { 'Hold their arms and legs down', 'Clear the area and protect their head', 'Put a spoon in their mouth', 'Give them water' } },
+    { text = 'A conscious diabetic patient is shaky, sweating and confused. What helps if their blood sugar is low?', answer = 3,
+      options = { 'Insulin', 'A cold shower', 'Sugar or a sweet drink', 'Exercise' } },
+    { text = 'An adult is choking and cannot speak or cough. What do you do?', answer = 4,
+      options = { 'Wait for them to pass out', 'Lay them on their back', 'Give them bread to swallow', 'Give back blows and abdominal thrusts' } },
+    { text = 'How should a patient with a nosebleed sit?', answer = 1,
+      options = { 'Leaning forward while pinching the nose', 'With the head tilted back', 'Lying flat on the back', 'With the head between the knees and nose open' } },
+
+    -- Procedure and conduct
+    { text = 'There are four patients and only you on scene. Who do you treat first?', answer = 2,
+      options = { 'The one who shouts loudest', 'The one with the most life-threatening condition you can treat', 'The one you know', 'The one closest to the ambulance' } },
+    { text = 'Shots are still being fired at your call. What do you do?', answer = 3,
+      options = { 'Run in and grab the patient', 'Go off duty', 'Stay back until police secure the area', 'Chase the shooter' } },
+    { text = 'You reach a call location. What do you change your call state to?', answer = 4,
+      options = { 'Assigned', 'En route', 'Transporting', 'On scene' } },
+    { text = 'A wounded criminal needs treatment. What do you do?', answer = 1,
+      options = { 'Treat them like any other patient', 'Refuse until they confess', 'Ask them to pay first', 'Leave them to police' } },
+    { text = 'A reporter asks about a patient\'s injuries. What do you say?', answer = 2,
+      options = { 'Everything you know', 'That you cannot share patient details', 'The patient\'s name only', 'Details, if they pay' } },
+    { text = 'What should you do after closing a call where you treated a patient?', answer = 3,
+      options = { 'Delete the call', 'Go straight off duty', 'File a medical report linked to the call', 'Tell the patient to write the report' } },
+    { text = 'What does radio code 10-52 mean?', answer = 4,
+      options = { 'On break', 'Message received', 'Scouting', 'Ambulance needed' } },
+}

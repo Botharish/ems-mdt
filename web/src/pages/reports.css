@@ -1,0 +1,9 @@
+.reports-list { display: grid; gap: .35rem; align-content: start; padding: .15rem; }
+.reports-list .pick { display: grid; gap: .4rem; }
+.reports-paper { display: grid; gap: 1.25rem; align-content: start; border-left: 1px solid var(--line); padding: .2rem .3rem 1rem 1.5rem; }
+.reports-paper h2 { font-size: 1.5rem; }
+.reports-paper h3 { font-size: 1rem; margin-bottom: .3rem; }
+.reports-paper footer { border-top: 1px solid var(--line); padding-top: 1rem; }
+.reports-paper textarea.input { min-height: 7rem; }
+.reports-note { display: grid; gap: .25rem; justify-items: start; background: var(--amber-soft); border-radius: .6rem; padding: .8rem 1rem; overflow-wrap: anywhere; }
+.reports-note .btn { margin-top: .5rem; }

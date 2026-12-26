@@ -1,0 +1,19 @@
+.missions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); gap: 2rem; align-items: start; }
+.missions header { margin-bottom: 1rem; }
+.missions h2 { font-size: 1.25rem; }
+.missions ul { list-style: none; padding: 0; }
+.missions-item { display: grid; gap: .3rem; padding: .9rem 0; border-top: 1px solid var(--line); }
+.missions-item h3 { font-size: 1rem; display: flex; align-items: center; gap: .4rem; }
+.missions-done { display: inline-flex; align-items: center; gap: .3rem; margin-left: auto; color: var(--green-ink); font: 600 .875rem var(--text); }
+.missions-progress { display: grid; grid-template-columns: 1fr 9.5rem; gap: .9rem; align-items: center; margin-top: .2rem; }
+.missions-progress > span { text-align: right; }
+.missions-rank { background: var(--amber-soft); border-radius: .75rem; padding: .9rem 1.1rem; margin-bottom: .4rem; }
+.missions-rank b { font: 800 1.5rem/1 var(--display); }
+.missions-goal { position: relative; margin: .8rem 0 .5rem; }
+.missions-goal .bar { background: #fff; }
+.missions-goal > i { position: absolute; top: -.25rem; bottom: -.25rem; width: 2px; background: var(--ink); }
+
+/* Rank missions alone, while daily tasks are switched off */
+.missions.solo { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+.missions.solo ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 2rem; }
+.missions-soon { background: var(--soft); border-radius: .75rem; padding: .8rem 1.1rem; }

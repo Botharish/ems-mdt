@@ -1,0 +1,23 @@
+.roster-filters { display: flex; align-items: center; gap: .7rem; margin-bottom: .7rem; }
+.roster-filters > select.input { width: 15rem; }
+.roster-filters > .muted { margin-left: auto; }
+.roster-search { position: relative; flex: 0 1 19rem; }
+.roster-search svg { position: absolute; left: .7rem; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.roster-search .input { padding-left: 2.3rem; }
+.roster-open { border: 0; background: none; padding: 0; text-align: left; display: block; max-width: 100%; border-radius: .4rem; }
+.roster-rating { display: inline-flex; align-items: center; gap: .3rem; font-variant-numeric: tabular-nums; }
+.roster-rating svg.lucide { width: 1rem; height: 1rem; color: var(--amber); fill: currentColor; }
+
+.roster-back { margin: 0 0 .6rem -.7rem; }
+.roster-file { display: grid; grid-template-columns: 19rem minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.roster-id { display: grid; justify-items: start; gap: .3rem; }
+.roster-id h2 { font-size: 1.375rem; margin-top: .4rem; }
+.roster-stats { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 1rem; }
+.roster-stats .stat b { font-size: 1.375rem; }
+
+.roster-histories { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.4rem 2rem; padding: .3rem .2rem; }
+.roster-history h3 { font-size: 1.0625rem; padding-bottom: .5rem; border-bottom: 1px solid var(--line-strong); }
+.roster-history > p { padding-top: .6rem; }
+.roster-history ul { list-style: none; padding: 0; }
+.roster-history li { padding: .6rem 0; border-bottom: 1px solid var(--line); }
+.roster-history li p { margin-top: .2rem; }

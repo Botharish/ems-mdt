@@ -1,0 +1,10 @@
+.mail-list { display: grid; align-content: start; gap: .2rem; grid-template-columns: minmax(0, 1fr); padding: 2px; }
+.mail-list small { flex: none; }
+.mail-preview { display: block; }
+.mail-new .mail-name, .mail-new .mail-subject { font-weight: 700; }
+
+.mail-letter { display: grid; gap: 1.1rem; }
+.mail-letter header { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; }
+.mail-letter h2 { font-size: 1.375rem; overflow-wrap: anywhere; min-width: 0; }
+.mail-parties { padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.mail-parties time { flex: none; }

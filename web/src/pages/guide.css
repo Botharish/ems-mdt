@@ -1,0 +1,11 @@
+.guide { columns: 2; column-gap: 3rem; column-rule: 1px solid var(--line); }
+.guide-topic { break-inside: avoid; padding-bottom: 1.75rem; }
+.guide-topic h2 { display: flex; align-items: center; gap: .6rem; font-size: 1.25rem; margin-bottom: .6rem; }
+.guide-topic h2 svg.lucide { color: var(--green); }
+.guide-topic ul { padding-left: 1.2rem; display: grid; gap: .35rem; }
+.guide-topic li::marker { color: var(--green); }
+.guide-topic dl { display: grid; }
+.guide-topic dl > div { display: grid; grid-template-columns: 5rem 1fr; padding: .35rem 0; border-top: 1px solid var(--line); }
+.guide-topic dl > div:first-child { border-top: 0; }
+.guide-topic dt { font-weight: 700; font-variant-numeric: tabular-nums; }
+.guide-topic dd { margin: 0; }

@@ -1,0 +1,38 @@
+.dash { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 1rem; min-height: 100%; }
+.dash > .panel { display: flex; flex-direction: column; }
+
+.standing.panel { display: grid; grid-template-columns: 10.5rem minmax(0, 1fr); gap: 1.1rem 1.6rem; align-items: center; }
+.standing-main { display: grid; gap: 1.1rem; }
+.standing-main h2 { font-size: 1.375rem; }
+.standing-facts { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); padding-top: 1rem; }
+.standing-facts > div + div { border-left: 1px solid var(--line); padding-left: 1.1rem; }
+.standing-facts dt { color: var(--muted); font-size: .875rem; }
+.standing-facts dd { margin: 0; font: 700 1.25rem var(--display); font-variant-numeric: tabular-nums; }
+.ring { width: 100%; }
+.ring circle { fill: none; stroke: var(--amber-soft); stroke-width: 9; }
+.ring .ring-value { stroke: var(--amber); stroke-linecap: round; transform: rotate(-90deg); transform-origin: center; }
+.ring text { text-anchor: middle; font: 800 30px var(--display); fill: var(--ink); }
+
+.live-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .8rem; margin-bottom: 1rem; }
+.live-cover b, .live-cover span { color: var(--ci); }
+.segments { display: flex; gap: 2px; height: .8rem; }
+.segments i { background: var(--c); }
+.segments i:first-child { border-radius: .25rem 0 0 .25rem; }
+.segments i:last-child { border-radius: 0 .25rem .25rem 0; }
+.segments i:only-child { border-radius: .25rem; }
+.legend { list-style: none; padding: 0; margin-top: .9rem; display: grid; gap: .3rem; }
+.legend li { display: flex; align-items: center; gap: .5rem; }
+.legend b { margin-left: auto; }
+
+.tasks { list-style: none; padding: 0; margin-top: .4rem; flex: 1; display: grid; align-content: space-evenly; }
+.tasks li { display: flex; align-items: center; gap: .9rem; padding: .55rem 0; }
+.tasks li + li { border-top: 1px solid var(--line); }
+.tasks .bar { margin-top: .35rem; }
+.task-done { color: var(--green); }
+.task-open { color: var(--line-strong); }
+
+.rating-head > b { font: 800 2.75rem/1 var(--display); margin-right: .3rem; }
+.rating-rows { list-style: none; padding: 0; margin-top: 1rem; display: grid; gap: .45rem; }
+.rating-rows li { display: grid; grid-template-columns: .7rem 1rem 1fr 2rem; gap: .5rem; align-items: center; }
+.rating-rows svg.lucide { width: .95rem; height: .95rem; color: var(--amber); fill: currentColor; }
+.rating-rows li > :last-child { text-align: right; }

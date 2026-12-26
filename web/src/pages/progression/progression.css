@@ -1,0 +1,23 @@
+.progress-search { width: 14rem; min-height: 2.4rem; }
+.progress-bar { width: 32%; }
+.progress-line { display: grid; grid-template-columns: minmax(0, 1fr) 3.2rem; align-items: center; gap: .8rem; }
+.progress-line b { text-align: right; }
+
+.mission-groups { gap: 1.75rem; }
+.mission-head { display: flex; align-items: baseline; gap: .8rem; margin-bottom: .3rem; }
+.mission-head h2 { font-size: 1.125rem; white-space: nowrap; }
+.mission-soon { background: var(--soft); border-radius: .6rem; padding: .8rem 1rem; }
+.mission-soon h2 { font-size: 1.0625rem; }
+.mission-table { table-layout: fixed; }
+.mission-table th:nth-child(2) { width: 30%; }
+.mission-table th:nth-child(3) { width: 11%; }
+.mission-table th:nth-child(4) { width: 8%; }
+.mission-table .off td:nth-child(-n+2) { opacity: .6; }
+
+.pipes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.pipe { background: var(--soft); border-radius: .75rem; padding: .9rem; display: grid; gap: .7rem; align-content: start; min-height: 12rem; }
+.pipe h2 { font-size: 1rem; display: flex; justify-content: space-between; }
+.pipe h2 span { color: var(--muted); }
+.pipe article { background: #fff; border: 1px solid var(--line-strong); border-radius: .6rem; padding: .8rem; display: grid; gap: .6rem; }
+.pipe-detail { display: block; }
+.pipe-recent { font-size: 1.0625rem; margin: .5rem 0 .3rem; }
